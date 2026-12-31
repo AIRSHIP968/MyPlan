@@ -6,6 +6,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-375a80)
 ![UI](https://img.shields.io/badge/UI-PySide6-08786d)
 ![Storage](https://img.shields.io/badge/data-local%20xlsx-28754c)
+[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-28664c)](LICENSE)
 
 Plan a project in a worksheet, arrange its branches on a canvas and keep a filtered task list on your desktop. MyPlan runs offline on Windows with a **Chinese interface**. No account, Office installation or spreadsheet service is required.
 
@@ -56,4 +57,4 @@ Find ShishiEdit.exe and SHA256SUMS.txt in dist. [VERSION](VERSION) controls the 
 
 Before release, review redistribution materials and test native reminders, display scaling and workbook migration on clean Windows systems. Compatibility is a maintenance priority. See [contribution guidelines](CONTRIBUTING.md), [security reporting](SECURITY.md) and [release notes](docs/RELEASE.md).
 
-GPL-3.0 is under review. No project license has been granted yet. See [third-party terms](THIRD_PARTY.md).
+MyPlan source code is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). See [third-party terms](THIRD_PARTY.md).

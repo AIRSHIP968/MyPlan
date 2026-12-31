@@ -1,6 +1,6 @@
 # 贡献指南 · Contributing
 
-许可和贡献条款确认前请先讨论方案，暂缓提交第三方代码或资源。请使用虚构数据，说明问题、最小复现步骤、预期结果、实际结果、Windows 和 Python 版本。安全问题按 [安全说明](SECURITY.md) 私下报告。
+请先讨论方案，确保你有权按 [GPL-3.0-only](LICENSE) 提交代码。引入第三方内容时请注明来源和许可。请使用虚构数据，说明问题、最小复现步骤、预期结果、实际结果、Windows 和 Python 版本。安全问题按 [安全说明](SECURITY.md) 私下报告。
 
 ## 开发流程
 
@@ -20,4 +20,4 @@
 6. 在空目录中只用导出件验证恢复。
 7. 确认无外部数据依赖，缓存可重建。
 
-Please discuss changes first while licensing is pending. Use fictional fixtures, keep patches focused and report the exact tests run. Never include personal workbooks, local paths or third-party assets without verified rights.
+Discuss changes first and ensure you have the right to contribute code under [GPL-3.0-only](LICENSE). Use fictional fixtures, keep patches focused and report the exact tests run. Never include personal workbooks, local paths or third-party assets without verified rights.

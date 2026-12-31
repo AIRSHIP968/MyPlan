@@ -6,6 +6,7 @@
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-375a80)
 ![PySide6](https://img.shields.io/badge/UI-PySide6-08786d)
 ![离线](https://img.shields.io/badge/data-local%20xlsx-28754c)
+[![License: GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-28664c)](LICENSE)
 
 把一个项目拆成多级任务，在表格里安排时间，在树根视图里梳理分支，再把今天要做的事情放在桌面上。MyPlan 是中文 Windows 桌面应用，离线使用，无需账号、Office 或 WPS。
 
@@ -60,4 +61,6 @@ python --version
 
 首发前核实再分发材料，在干净 Windows 主机验证提醒、不同显示缩放与跨机恢复。后续优先维护工作簿兼容性和已有交互。请先阅读 [贡献指南](CONTRIBUTING.md) 和 [安全说明](SECURITY.md)。
 
-**许可证待确认。** GPL-3.0 是预审目标，尚未授予项目开源许可。第三方组件遵循各自条款，见 [依赖与授权](THIRD_PARTY.md)。
+## 开源许可
+
+MyPlan 项目源码采用 [GNU 通用公共许可证第 3 版](LICENSE)（`GPL-3.0-only`），仅适用第 3 版。第三方组件遵循各自条款，见 [依赖与授权](THIRD_PARTY.md)。
